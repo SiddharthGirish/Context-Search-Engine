@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+venv/
+venv_cuda/
+
+# Generated files
+offload/
+
+indexes/*
+!indexes/.gitkeep
+
+src/indexes/*
+!src/indexes/.gitkeep
+
+data/*
+!data/.gitkeep
+
+src/data/*
+!src/data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
